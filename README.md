@@ -15,8 +15,8 @@ Newest files (these links always point at the latest release):
 | Windows portable | [BGRC-Portable.exe](https://github.com/MechItAll-LLC/bgrc-releases/releases/latest/download/BGRC-Portable.exe) |
 | Android | [BGRC.apk](https://github.com/MechItAll-LLC/bgrc-releases/releases/latest/download/BGRC.apk) |
 
-Legal (also served at https://mechitall-llc.github.io/bgrc-releases/):
-[Privacy Policy](privacy.html) · [Terms of Use](terms.html) · [Delete your data](account-deletion.html)
+Legal (on the MechItAll website; the copies here say "moved"):
+[Privacy Policy](https://mechitall.com/legal/apps/bgrc/privacy) · [Terms of Use](https://mechitall.com/legal/apps/bgrc/terms) · [Delete your data](https://mechitall.com/legal/apps/bgrc/delete-account) · [Help](https://mechitall.com/help)
 
 The game's source code is private; this repository only holds release files and these pages.
 Contact: contact@mechitall.com
